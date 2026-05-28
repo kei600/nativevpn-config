@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "updated_at": "2026-05-28T16:00:00Z",
+  "servers": [
+    {
+      "id": "mn-vless-1",
+      "name": "Mongolia — Argun (VLESS)",
+      "country": "Mongolia",
+      "flag": "🇲🇳",
+      "endpoint": "103.168.56.53:443",
+      "proto": "vless",
+      "vlessURL": "vless://b2fdd68f-25d6-45ec-8ea1-188a3c163b61@103.168.56.53:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=ldCiM9-O90iwTpDMAC-01VLryiBFuv3E1Iu89YGZmAk&sid=f58dd930ebe93a6d&type=tcp#Argun-MN"
+    }
+  ]
+}
