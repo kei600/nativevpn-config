@@ -1,15 +1,15 @@
 {
-  "version": 2,
-  "updated_at": "2026-06-01T05:30:00Z",
+  "version": 3,
+  "updated_at": "2026-06-01T06:00:00Z",
   "servers": [
     {
       "id": "mn-hy2-1",
       "name": "Mongolia ⚡ Hysteria2 (хурдан)",
       "country": "Mongolia",
       "flag": "🇲🇳",
-      "endpoint": "103.168.56.53:8443",
+      "endpoint": "103.168.56.53:443",
       "proto": "hysteria2",
-      "hysteriaURL": "hy2://t1yJB9d0WzxHIUxbtmWLWQ%3D%3D@103.168.56.53:8443?sni=bing.com&pinSHA256=0EF79915F8B40E1607A1200C0D9C4696AFEADDC7EF4789318820E4CFFD292274#Argun-MN-Hysteria2"
+      "hysteriaURL": "hy2://t1yJB9d0WzxHIUxbtmWLWQ%3D%3D@103.168.56.53:443?sni=bing.com&pinSHA256=0EF79915F8B40E1607A1200C0D9C4696AFEADDC7EF4789318820E4CFFD292274#Argun-MN-Hysteria2"
     },
     {
       "id": "mn-vless-1",
