@@ -1,15 +1,26 @@
 {
-  "version": 4,
-  "updated_at": "2026-06-01T06:30:00Z",
+  "version": 5,
+  "updated_at": "2026-06-01",
   "servers": [
     {
-      "id": "mn-vless-1",
-      "name": "Mongolia — Argun (VLESS)",
+      "id": "jp-hy2-tokyo",
+      "name": "Japan 🇯🇵 Tokyo ⚡ Hysteria2 (4K)",
+      "country": "Japan",
+      "flag": "🇯🇵",
+      "endpoint": "66.42.34.49:443",
+      "proto": "hysteria2",
+      "hysteriaURL": "hy2://43eTEGsWvliehzB7WyErw@66.42.34.49:443?sni=bing.com&pinSHA256=5230C7DBA367641DA80D41220510BA87E01E2F37407E0DBE3EB24626CD1740F0#Tokyo-JP-Hysteria2",
+      "isPremium": false
+    },
+    {
+      "id": "mn-vless-argun",
+      "name": "Mongolia 🇲🇳 Argun (VLESS)",
       "country": "Mongolia",
       "flag": "🇲🇳",
       "endpoint": "103.168.56.53:443",
       "proto": "vless",
-      "vlessURL": "vless://b2fdd68f-25d6-45ec-8ea1-188a3c163b61@103.168.56.53:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=ldCiM9-O90iwTpDMAC-01VLryiBFuv3E1Iu89YGZmAk&sid=f58dd930ebe93a6d&type=tcp#Argun-MN"
+      "vlessURL": "vless://b2fdd68f-25d6-45ec-8ea1-188a3c163b61@103.168.56.53:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=ldCiM9-O90iwTpDMAC-01VLryiBFuv3E1Iu89YGZmAk&sid=f58dd930ebe93a6d&type=tcp#Argun-MN",
+      "isPremium": false
     }
   ]
 }
